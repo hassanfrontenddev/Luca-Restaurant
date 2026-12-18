@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Image unavailable">
+  <rect width="800" height="600" fill="#ebe5d9"/>
+  <g fill="none" stroke="#a33d2d" stroke-width="6" stroke-linecap="round" transform="translate(400 270)">
+    <circle r="70"/><circle r="46" stroke="#d6a85f"/>
+    <path d="M-120-60v50a16 16 0 0 0 32 0v-50M-104-10v90M110-64c-22 14-26 52-10 72v72"/>
+  </g>
+  <text x="400" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#77736b">LUCA — photo unavailable</text>
+</svg>

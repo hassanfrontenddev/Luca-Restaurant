@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUCA — Italian Kitchen | Authentic Italian Restaurant in Agadir</title>
+  <meta name="description" content="LUCA — Italian Kitchen. Wood-fired pizza, fresh handmade pasta and timeless Italian recipes in Agadir. A front-end portfolio demonstration website.">
+  <meta name="theme-color" content="#20251F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2320251F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-style='italic' text-anchor='middle' fill='%23D6A85F'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="http
+s://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-tagliatelle.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="LUCA — Italian Kitchen, back to top">
+        <span class="logo-mark">Luca</span>
+        <span class="logo-sub">Italian Kitchen</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#menu">Our Menu</a></li>
+          <li><a class="nav-link" href="#about">About Us</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#reservations">Reservations</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="order-toggle" id="order-toggle" type="button" aria-haspopup="dialog" aria-controls="order-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="order-toggle-label">Order</span>
+          <span class="order-count" id="order-count" aria-hidden="true">0</span>
+          <span class="visually-hidden" id="order-count-text">0 items in your order</span>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/images/hero-tagliatelle.jpg" alt="Fresh tagliatelle with ragù, parmesan and herbs on a dark plate" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light">Cucina Italiana · Agadir</p>
+        <h1 class="hero-title">Authentic Italian Taste, <em>Made With Love.</em></h1>
+        <p class="hero-text">Discover the beauty of Italian cuisine, crafted with fresh ingredients and timeless recipes.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#menu">Explore Our Menu</a>
+          <a class="btn btn-outline-light" href="#reservations">Reserve a Table</a>
+        </div>
+        <ul class="hero-highlights">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5-2-8-6-8-11 4 0 7 2 8 5 1-5 4-8 8-9 0 7-3 12-8 15z"/></svg>
+            <span>Fresh Ingredients</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M9 9h6M9 13h6"/></svg>
+            <span>Authentic Recipes</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14a4 4 0 1 1 1.5-7.7 4 4 0 0 1 7 0A4 4 0 1 1 17 14v5H7v-5z"/><path d="M7 17h10"/></svg>
+            <span>Expert Chefs</span>
+          </li>
+        </ul>
+      </div>
+      <a class="hero-scroll" href="#categories" aria-label="Scroll to food categories"><span></span></a>
+    </section>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section class="section categories" id="categories" aria-labelledby="categories-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">01</span> La Carta</p>
+          <h2 class="section-title" id="categories-title">From antipasti to <em>dolci</em></h2>
+          <p class="section-lead">Choose a course to jump straight to that part of the menu.</p>
+        </header>
+        <ul class="category-grid">
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="starters">
+            <img src="assets/images/category-starters.jpg" alt="Fresh mixed salad with red onion on a dark plate" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Starters</span><span class="category-note">Antipasti</span></span></a></li>
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="pizza">
+            <img src="assets/images/category-pizza.jpg" alt="Sliced wood-fired pizza on a wooden board" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Pizza</span><span class="category-note">Forno a legna</span></span></a></li>
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="pasta">
+            <img src="assets/images/category-pasta.jpg" alt="Spaghetti with prawns and cherry tomatoes in a pan" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Pasta</span><span class="category-note">Fatta in casa</span></span></a></li>
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="main-courses">
+            <img src="assets/images/category-main-courses.jpg" alt="Grilled chop with roasted potatoes and broccolini" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Main Courses</span><span class="category-note">Secondi</span></span></a></li>
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="desserts">
+            <img src="assets/images/category-desserts.jpg" alt="Stack of dark chocolate brownies with chocolate drizzle" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Desserts</span><span class="category-note">Dolci</span></span></a></li>
+          <li class="reveal"><a class="category-card" href="#menu" data-category-link="drinks">
+            <img src="assets/images/category-drinks.jpg" alt="Three colourful drinks lined up on a bar counter" loading="lazy" width="720" height="900">
+            <span class="category-info"><span class="category-name">Drinks</span><span class="category-note">Bevande</span></span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">02</span> Il Menù</p>
+          <h2 class="section-title" id="menu-title">Our <em>Menu</em></h2>
+          <p class="section-lead">Seasonal plates cooked to order. Prices are fictional demonstration prices in Moroccan dirham (MAD).</p>
+        </header>
+
+        <div class="menu-controls reveal">
+          <div class="menu-filters" id="menu-filters" role="group" aria-label="Filter menu by category">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="starters" aria-pressed="false">Starters</button>
+            <button class="filter-btn" type="button" data-filter="pizza" aria-pressed="false">Pizza</button>
+            <button class="filter-btn" type="button" data-filter="pasta" aria-pressed="false">Pasta</button>
+            <button class="filter-btn" type="button" data-filter="main-courses" aria-pressed="false">Main Courses</button>
+            <button class="filter-btn" type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+            <button class="filter-btn" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+          </div>
+          <div class="menu-search">
+            <label class="visually-hidden" for="menu-search">Search the menu</label>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="menu-search" placeholder="Search dishes…" autocomplete="off">
+          </div>
+        </div>
+
+        <p class="menu-status" id="menu-status" role="status" aria-live="polite"></p>
+        <ul class="menu-grid" id="menu-grid"></ul>
+        <div class="menu-empty" id="menu-empty" hidden>
+          <p class="menu-empty-title">Niente… no dishes match.</p>
+          <p>Try another word or reset the filters.</p>
+          <button class="btn btn-dark" type="button" id="menu-reset">Show all dishes</button>
+        </div>
+        <noscript><p class="notice">The interactive menu needs JavaScript. Please enable it to browse the dishes.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img class="about-img-main" src="assets/images/about-interior.jpg" alt="Warm restaurant interior with wooden tables and pendant lights" loading="lazy" width="960" height="1200">
+          <img class="about-img-small" src="assets/images/about-fresh-pasta.jpg" alt="Nests of fresh handmade pasta with cherry tomatoes and basil" loading="lazy" width="720" height="720">
+          <p class="about-stamp" aria-hidden="true"><span>Fatto</span><span>a mano</span></p>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow"><span class="eyebrow-num">03</span> La Nostra Storia</p>
+          <h2 class="section-title" id="about-title">A Passion for <em>Italian Food.</em></h2>
+          <p class="about-intro">LUCA is a neighbourhood Italian kitchen by the Atlantic, where the dough rests for two days, the sauce simmers all morning and nobody is ever rushed from the table.</p>
+          <p>We cook the way Italian families do: a short list of excellent ingredients, treated simply and served generously. Every plate that leaves our kitchen should taste like someone made it just for you.</p>
+          <dl class="about-values">
+            <div>
+              <dt>Our philosophy</dt>
+              <dd>Few ingredients, nothing to hide. Tradition first, then a little curiosity.</dd>
+            </div>
+            <div>
+              <dt>Fresh ingredients</dt>
+              <dd>Pasta rolled daily, market vegetables and fish from the morning catch.</dd>
+            </div>
+            <div>
+              <dt>Quality &amp; hospitality</dt>
+              <dd>Warm service, honest portions and a table that is yours for the evening.</dd>
+            </div>
+          </dl>
+          <a class="btn btn-dark" href="#reservations">Join us for dinner</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head section-head-light reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-num">04</span> Galleria</p>
+          <h2 class="section-title" id="gallery-title">A taste of <em>the table</em></h2>
+          <p class="section-lead">Select any photo to view it larger.</p>
+        </header>
+        <ul class="gallery-grid" id="gallery-grid">
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-pizza.jpg" data-caption="Italian pizza, straight from the oven">
+            <img src="assets/images/gallery-pizza.jpg" alt="Italian pizza with tomatoes, mushrooms and rocket on a dark table" loading="lazy" width="1200" height="900"><span class="gallery-caption">Italian pizza</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-pasta.jpg" data-caption="Fresh pasta with clams">
+            <img src="assets/images/gallery-pasta.jpg" alt="Plate of fresh spaghetti with clams and chilli" loading="lazy" width="1200" height="900"><span class="gallery-caption">Fresh pasta</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-steak.jpg" data-caption="Grilled steak with hand-cut fries">
+            <img src="assets/images/gallery-steak.jpg" alt="Grilled steak served with hand-cut fries and herbs" loading="lazy" width="1200" height="900"><span class="gallery-caption">From the grill</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-dessert.jpg" data-caption="Panna cotta with fresh strawberries">
+            <img src="assets/images/gallery-dessert.jpg" alt="Small glasses of panna cotta topped with fresh strawberries" loading="lazy" width="1200" height="900"><span class="gallery-caption">Dolci</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-interior.jpg" data-caption="The dining room">
+            <img src="assets/images/gallery-interior.jpg" alt="Restaurant dining room with dark wood tables and warm lighting" loading="lazy" width="1200" height="900"><span class="gallery-caption">The dining room</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-chef-flame.jpg" data-caption="Our chef at the stove">
+            <img src="assets/images/gallery-chef-flame.jpg" alt="Chef cooking with a flaming pan in a professional kitchen" loading="lazy" width="1200" height="900"><span class="gallery-caption">At the stove</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-chef-plating.jpg" data-caption="Plating at the pass">
+            <img src="assets/images/gallery-chef-plating.jpg" alt="Chef carefully plating a dish under copper heat lamps" loading="lazy" width="1200" height="900"><span class="gallery-caption">At the pass</span></button></li>
+          <li class="reveal"><button class="gallery-item" type="button" data-full="assets/images/gallery-wine.jpg" data-caption="Salute — a toast among friends">
+            <img src="assets/images/gallery-wine.jpg" alt="Friends raising glasses of red wine in a toast" loading="lazy" width="1200" height="900"><span class="gallery-caption">Salute</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">05</span> Parole Gentili</p>
+          <h2 class="section-title" id="testimonials-title">What guests <em>might say</em></h2>
+          <p class="notice notice-inline">Sample demonstration testimonials — fictional guests, not real verified reviews.</p>
+        </header>
+        <ul class="testimonial-grid">
+          <li class="testimonial reveal">
+            <p class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></p>
+            <blockquote>“The Margherita tastes like a summer in Naples. Blistered crust, bright tomato, and service that makes you feel like family.”</blockquote>
+            <p class="testimonial-author"><span class="avatar" aria-hidden="true">SB</span><span><strong>Salma B.</strong><small>Sample guest</small></span></p>
+          </li>
+          <li class="testimonial reveal">
+            <p class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></p>
+            <blockquote>“We came for the pasta and stayed three hours. The creamy mushroom pappardelle is the dish I keep thinking about.”</blockquote>
+            <p class="testimonial-author"><span class="avatar" aria-hidden="true">MR</span><span><strong>Marco R.</strong><small>Sample guest</small></span></p>
+          </li>
+          <li class="testimonial reveal">
+            <p class="stars" role="img" aria-label="Rated 4 out of 5 stars"><span aria-hidden="true">★★★★</span><span class="star-off" aria-hidden="true">★</span></p>
+            <blockquote>“A beautiful room, a perfectly cooked ribeye and a lava cake worth saving space for. Book ahead on weekends.”</blockquote>
+            <p class="testimonial-author"><span class="avatar" aria-hidden="true">YA</span><span><strong>Youssef A.</strong><small>Sample guest</small></span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ RESERVATIONS ============ -->
+    <section class="section reservations" id="reservations" aria-labelledby="reservations-title">
+      <div class="container">
+      <div class="reservation-grid">
+        <div class="reservation-aside reveal">
+          <img src="assets/images/reservation-table.jpg" alt="Elegant set table with plated dishes and wine glasses" loading="lazy" width="1200" height="900">
+          <div class="reservation-aside-body">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-num">06</span> Prenotazioni</p>
+            <h2 class="section-title" id="reservations-title">Reserve <em>a Table</em></h2>
+            <p>Tell us when you would like to join us and we will have a table waiting.</p>
+            <ul class="reservation-facts">
+              <li><strong>Lunch</strong> 12:00 – 15:30</li>
+              <li><strong>Dinner</strong> 18:30 – 23:00</li>
+              <li><strong>Groups</strong> up to 12 guests online</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="form reservation-form reveal" id="reservation-form" novalidate>
+          <p class="notice"><strong>Front-end demonstration.</strong> This form validates your details in the browser only. Nothing is sent and no real booking is made — real reservations require a backend or a reservation service.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="res-name">Full name <span aria-hidden="true">*</span></label>
+              <input type="text" id="res-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="res-name-error">
+              <p class="field-error" id="res-name-error"></p>
+            </div>
+            <div class="field">
+              <label for="res-email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="res-email" name="email" autocomplete="email" maxlength="120" required aria-describedby="res-email-error">
+              <p class="field-error" id="res-email-error"></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="res-phone">Phone number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="res-phone" name="phone" autocomplete="tel" maxlength="24" placeholder="+212 600 000 000" required aria-describedby="res-phone-error">
+              <p class="field-error" id="res-phone-error"></p>
+            </div>
+            <div class="field">
+              <label for="res-guests">Number of guests <span aria-hidden="true">*</span></label>
+              <input type="number" id="res-guests" name="guests" min="1" max="12" step="1" inputmode="numeric" placeholder="2" required aria-describedby="res-guests-error">
+              <p class="field-error" id="res-guests-error"></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="res-date">Reservation date <span aria-hidden="true">*</span></label>
+              <input type="date" id="res-date" name="date" required aria-describedby="res-date-error">
+              <p class="field-error" id="res-date-error"></p>
+            </div>
+            <div class="field">
+              <label for="res-time">Reservation time <span aria-hidden="true">*</span></label>
+              <input type="time" id="res-time" name="time" min="12:00" max="22:30" step="900" required aria-describedby="res-time-error">
+              <p class="field-error" id="res-time-error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="res-requests">Special requests <span class="optional">(optional)</span></label>
+            <textarea id="res-requests" name="requests" rows="3" maxlength="500" placeholder="Allergies, celebrations, seating preferences…"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Submit Reservation</button>
+          <div class="form-feedback" id="reservation-feedback" role="status" aria-live="polite" tabindex="-1" hidden></div>
+        </form>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT & INFORMATION ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">07</span> Contatti</p>
+          <h2 class="section-title" id="contact-title">Come and <em>find us</em></h2>
+          <p class="notice notice-inline">All contact details below are demonstration data — the address, phone number and email are placeholders.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="info-card reveal">
+            <h3 class="info-title">LUCA — Italian Kitchen</h3>
+            <dl class="info-list">
+              <div>
+                <dt>Address</dt>
+                <dd><address>Agadir, Morocco<br><small>(fictional demo address)</small></address></dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+212600000000">+212 600 000 000</a><br><small>(placeholder)</small></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@luca.example">hello@luca.example</a><br><small>(placeholder)</small></dd>
+              </div>
+              <div>
+                <dt>Opening hours</dt>
+                <dd>
+                  <ul class="hours">
+                    <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+                    <li><span>Fri – Sat</span><span>12:00 – 00:00</span></li>
+                    <li><span>Sunday</span><span>12:00 – 22:30</span></li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+            <ul class="social-links" aria-label="Social media (demo links)">
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a></li>
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7a1.5 1.5 0 0 1 1.5-1.5H17V3h-2.5A4 4 0 0 0 10.5 7v1.5H8V11h2.5v10H14V11h2.5l.5-2.5H14z"/></svg></a></li>
+              <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.8"/></svg></a></li>
+            </ul>
+          </div>
+
+          <form class="form contact-form reveal" id="contact-form" novalidate>
+            <h3 class="info-title">Send us a message</h3>
+            <div class="field">
+              <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="contact-name-error">
+              <p class="field-error" id="contact-name-error"></p>
+            </div>
+            <div class="field">
+              <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" autocomplete="email" maxlength="120" required aria-describedby="contact-email-error">
+              <p class="field-error" id="contact-email-error"></p>
+            </div>
+            <div class="field">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" rows="4" maxlength="1000" required aria-describedby="contact-message-error"></textarea>
+              <p class="field-error" id="contact-message-error"></p>
+            </div>
+            <button class="btn btn-dark btn-block" type="submit">Send Message</button>
+            <p class="form-note">Demo form — messages are validated in your browser and are not sent anywhere.</p>
+            <div class="form-feedback" id="contact-feedback" role="status" aria-live="polite" tabindex="-1" hidden></div>
+          </form>
+
+          <figure class="map-card reveal">
+            <iframe title="Map of Agadir, Morocco — demo location for LUCA" loading="lazy" referrerpolicy="no-referrer"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-9.660%2C30.395%2C-9.550%2C30.445&amp;layer=mapnik&amp;marker=30.4202%2C-9.5982"></iframe>
+            <figcaption><strong>Demo location:</strong> Agadir, Morocco. LUCA is a fictional restaurant — the pin is illustrative only. <a href="https://www.openstreetmap.org/?mlat=30.4202&amp;mlon=-9.5982#map=14/30.4202/-9.5982" target="_blank" rel="noopener noreferrer">Open larger map</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-light" href="#home" aria-label="LUCA — Italian Kitchen, back to top">
+          <span class="logo-mark">Luca</span>
+          <span class="logo-sub">Italian Kitchen</span>
+        </a>
+        <p>Wood-fired pizza, handmade pasta and unhurried Italian hospitality on the Atlantic coast.</p>
+        <ul class="social-links social-links-light" aria-label="Social media (demo links)">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7a1.5 1.5 0 0 1 1.5-1.5H17V3h-2.5A4 4 0 0 0 10.5 7v1.5H8V11h2.5v10H14V11h2.5l.5-2.5H14z"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (demo link, opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.8"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Menu categories">
+        <h3>Menu</h3>
+        <ul>
+          <li><a href="#menu" data-category-link="starters">Starters</a></li>
+          <li><a href="#menu" data-category-link="pizza">Pizza</a></li>
+          <li><a href="#menu" data-category-link="pasta">Pasta</a></li>
+          <li><a href="#menu" data-category-link="main-courses">Main Courses</a></li>
+          <li><a href="#menu" data-category-link="desserts">Desserts</a></li>
+          <li><a href="#menu" data-category-link="drinks">Drinks</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3>Visit</h3>
+        <address>
+          Agadir, Morocco<br>
+          <a href="tel:+212600000000">+212 600 000 000</a><br>
+          <a href="mailto:hello@luca.example">hello@luca.example</a>
+        </address>
+        <p class="footer-demo">Demonstration contact data.</p>
+        <form class="newsletter" id="newsletter-form" novalidate>
+          <label for="newsletter-email">Seasonal menu news</label>
+          <div class="newsletter-row">
+            <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="120" aria-describedby="newsletter-feedback">
+            <button type="submit" aria-label="Subscribe to newsletter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="container"><div class="footer-bottom">
+      <p>© <span id="current-year">2026</span> LUCA — Italian Kitchen. Fictional restaurant created as a front-end portfolio project.</p>
+      <p>Photography from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+    </div></div>
+  </footer>
+
+  <!-- ============ ORDER DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="order-drawer" id="order-drawer" role="dialog" aria-modal="true" aria-labelledby="order-title" aria-hidden="true" tabindex="-1">
+    <header class="order-head">
+      <h2 id="order-title">Your Order</h2>
+      <button class="icon-btn" id="order-close" type="button" aria-label="Close order">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <div class="order-body">
+      <p class="order-empty" id="order-empty">Your order is empty. Add a dish from the menu to get started.</p>
+      <ul class="order-list" id="order-list"></ul>
+    </div>
+    <footer class="order-foot">
+      <p class="order-total"><span>Total</span><strong id="order-total">0 MAD</strong></p>
+      <p class="notice notice-small">Demo order list — there is no online payment or checkout. It is saved in this browser only.</p>
+      <div class="order-actions">
+        <button class="btn btn-ghost" type="button" id="order-clear">Clear order</button>
+        <a class="btn btn-primary" href="#reservations" id="order-reserve">Reserve a Table</a>
+      </div>
+    </footer>
+  </aside>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true" tabindex="-1">
+    <button class="lightbox-btn lightbox-close" id="lightbox-close" type="button" aria-label="Close photo viewer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+      <figcaption><span id="lightbox-caption"></span><span id="lightbox-counter"></span></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" id="lightbox-next" type="button" aria-label="Next photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- ============ TOAST + BACK TO TOP ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
